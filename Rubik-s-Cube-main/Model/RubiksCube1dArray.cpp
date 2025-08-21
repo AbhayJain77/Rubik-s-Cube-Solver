@@ -1,6 +1,7 @@
 //
-// Created by adnan ahmad
+// Created by Abhay Jain
 //
+
 
 #include "RubiksCube.h"
 

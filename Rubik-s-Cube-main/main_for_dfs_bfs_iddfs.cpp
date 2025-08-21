@@ -15,7 +15,7 @@ int main()
     int a;
     cout << "Enter the number of moves to shuffle the cube: ";
     cin >> a;
-    // cout << "Adnan";
+    // cout << "Abhay";
 
     // Shuffle the cube 4 times
     vector<RubiksCube::MOVE> shuffleMoves = rubiksCube.randomShuffleCube(a);
@@ -24,7 +24,7 @@ int main()
     {
         cout << RubiksCube::getMove(move) << " ";
     }
-    // cout << "adnan" << endl;
+    // cout << "Abhay" << endl;
     cout << endl;
     rubiksCube.print();
 

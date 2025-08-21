@@ -1,6 +1,7 @@
 //
-// Created by adnan ahmad
+// Created by Abhay Jain
 //
+
 
 // to get saved from the error of the compiler we are usinng directive for this
 #ifndef RUBIKS_CUBE_SOLVER_RUBIKSCUBE_H // if not defined then it will continue else it will not coninue further

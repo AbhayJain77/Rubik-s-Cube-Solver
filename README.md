@@ -30,3 +30,4 @@ Rubik's-Cube-Solver- Using Korf's IDA* Algorithm
 - Achieved a solving time **under 3 seconds** for Rubik's Cube **jumbled 8 times** using **BFS**,**DFS** and **IDDFS** algorithm.
 - Implemented the Korf's IDA*  Algorithm, achieving a solving time of **under 10 seconds** for a Rubik's Cube **jumbled 13 times**.
 
+Thank You

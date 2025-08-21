@@ -1,5 +1,5 @@
 //
-// Created by adnan ahmad
+// Created by Abhay Jain
 //
 
 #include "PatternDatabase.h"

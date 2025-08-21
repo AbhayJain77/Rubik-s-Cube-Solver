@@ -1,7 +1,6 @@
 //
-// Created by adnan ahmad
+// Created by Abhay Jain
 //
-
 #ifndef RUBIKS_CUBE_SOLVER_PATTERNDATABASE_H
 #define RUBIKS_CUBE_SOLVER_PATTERNDATABASE_H
 

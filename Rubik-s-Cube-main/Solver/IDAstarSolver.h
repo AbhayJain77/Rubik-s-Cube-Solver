@@ -1,6 +1,8 @@
 #ifndef RUBIKS_CUBE_SOLVER_IDASTARSOLVER_H
 #define RUBIKS_CUBE_SOLVER_IDASTARSOLVER_H
-
+//
+// Created by Abhay Jain
+//
 #include <bits/stdc++.h>
 #include "../Model/RubiksCube.h"
 #include "../PatternDatabases/CornerPatternDatabase.h"
